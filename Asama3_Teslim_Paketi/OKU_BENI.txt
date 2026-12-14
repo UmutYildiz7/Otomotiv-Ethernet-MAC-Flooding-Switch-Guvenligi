@@ -1,0 +1,12 @@
+AŞAMA 3 TESLİM PAKETİ
+
+Dosyalar:
+- Asama3_Deney_Protokolu.docx
+- Asama3_Tekrar_Bazli_Olcumler.csv
+- Asama3_Cihaz_Kayitlari.txt
+- Asama3_Sonuclar_ve_Sinirliliklar.docx
+
+Önemli:
+Bu paket Packet Tracer simülasyonunu belgelemektedir. Gerçek PCAP veya fiziksel donanım
+ölçümü içermez. Tekrar satırları, kullanıcının 10 tekrarın tamamı için doğruladığı özet
+sonuçlara dayanır; her tekrarın bağımsız ham CLI çıktısı mevcut değildir.

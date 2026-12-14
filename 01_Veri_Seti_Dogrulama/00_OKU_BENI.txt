@@ -1,0 +1,18 @@
+AŞAMA 1 – VERİ SETİ DOĞRULAMA TESLİMİ
+
+Dosyalar:
+01_Veri_Kaynagi_Aciklamasi.pdf/.txt : Kaynak, yazar, DOI, lisans ve kapsam.
+02_PCAP_CSV_Dogrulama_Raporu.pdf/.md : Yapısal doğrulama yöntemi ve sonuçları.
+02_Dogrulama_Kontrol_Listesi.csv : Kontrollerin durum tablosu.
+03_Sinif_Dagilimi.csv : Etiket sınıflarının sayıları ve yüzdeleri.
+04_Ham_Paket_Analiz_Ciktisi.csv : Her paketin sıra no, zaman damgası, etiket, kaynak MAC ve zaman penceresi.
+04_Dogrulama_Kodu.py : Tekrar çalıştırılabilir kod.
+05_Ham_Analiz_Ciktisi.txt : Gerçek çalıştırma özeti.
+05_Sinif_Dagilimi_Grafigi.png : Sınıf dağılımı grafiği.
+06_Kaynak_Dosya_SHA256.txt : Kaynak dosyaların SHA-256 özetleri.
+
+Tekrar çalıştırma:
+python 04_Dogrulama_Kodu.py --pcap <test.pcap> --labels <y_test.csv> --out <cikti_klasoru>
+
+Gereksinimler: Python 3.9+, numpy, pandas, matplotlib.
+Önemli: Bu teslim test dosyalarını kapsar. Sayı/sıra eşleşmesi yapısal tutarlılığı gösterir; semantik etiket doğruluğunu tek başına kanıtlamaz.

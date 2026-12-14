@@ -1,0 +1,28 @@
+{
+  "pcap_packets": 791611,
+  "csv_rows": 791611,
+  "packet_ids_sequential": true,
+  "label_distribution": {
+    "Normal": 660777,
+    "C_D": 41203,
+    "C_R": 29847,
+    "P_I": 26013,
+    "F_I": 16962,
+    "M_F": 16809
+  },
+  "duration_s": 396.6286458969116,
+  "mf_packets": 16809,
+  "mf_runs": 14104,
+  "mean_run": 1.1917895632444697,
+  "max_run": 5,
+  "mean_packet_index_gap": 3.0165397429795338,
+  "mean_interarrival_ms": 1.1898561893673751,
+  "median_interarrival_ms": 1.1649131774902344,
+  "unique_src_mac_mf": 3000,
+  "mac_entropy_bits": 11.545170158736541,
+  "mf_windows": {
+    "7": 16809
+  },
+  "first_ts": 1599904979.795192,
+  "last_ts": 1599905376.423838
+}

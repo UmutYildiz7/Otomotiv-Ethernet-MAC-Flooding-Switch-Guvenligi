@@ -1,0 +1,10 @@
+﻿kontrol,durum,aciklama
+PCAP dosyası okunabildi,BAŞARILI,Classic PCAP; magic=4d3cb2a1; linktype=1 (Ethernet)
+PCAP paket sayısı,BAŞARILI,791611
+CSV satır sayısı,BAŞARILI,791611
+PCAP ve CSV satır sayısı eşit,BAŞARILI,791611 == 791611
+Paket ID'leri 1..N kesintisiz,BAŞARILI,"İlk=1, son=791611"
+Etiket sınıfı sayısı,BAŞARILI,6
+M_F paket sayısı,BİLGİ,16809
+PCAP zaman damgaları monotonik,BAŞARILI,Zaman damgası sırası kontrol edildi
+Etiketlerin anlamsal doğruluğu,DOĞRULANMADI,Satır sayısı ve sıra numarası tek başına paket içeriğiyle semantik etiket eşleşmesini kanıtlamaz

@@ -1,0 +1,29 @@
+VERİ KAYNAĞI AÇIKLAMASI
+TOW-IDS: Automotive Ethernet Intrusion Dataset
+
+Veri seti künyesi
+• Yayıncı: IEEE DataPort
+• Yazarlar: Mee Lan Han, ByungIl Kwak ve Huy Kang Kim
+• Veri kaydı tarihi: 1 Kasım 2022 (IEEE DataPort kaydında Date Created)
+• DOI: 10.21227/bz0w-zc12
+• Kaynak kayıt: https://doi.org/10.21227/bz0w-zc12
+• Lisans: Creative Commons Attribution (CC BY)
+• Veri biçimleri: PCAP ve CSV
+
+Kapsam
+Yayıncı açıklamasına göre veri seti otomotiv Ethernet ortamındaki AVTP, gPTP ve UDP trafiğini kapsar. UDP trafiğinin CAN mesajlarından dönüştürüldüğü belirtilir. Saldırı etiketleri Normal, F_I (Frame Injection), P_I (PTP Sync), M_F (Switch/MAC Flooding), C_D (CAN DoS) ve C_R (CAN Replay) şeklindedir.
+
+Bu teslimde incelenen dosyalar
+• Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap
+• y_test.csv
+
+Arşivde eğitim dosyaları da bulunmaktadır; bu rapordaki sayısal analiz test PCAP ve y_test.csv çiftiyle sınırlıdır. Arşivde veya yayıncı kayıt ekranında açık bir sürüm numarası bulunmadığından, incelenen sürüm indirilen TOW-IDS_DATASET.zip dosyasının SHA-256 özetiyle tanımlanmıştır.
+
+Lisans ve atıf
+Veri seti CC BY lisansıyla listelenmiştir. Yeniden kullanımda veri seti yazarlarına ve IEEE DataPort kaydına atıf verilmelidir. Yayıncı ayrıca veri setini destekleyen TOW-IDS makalesinin de kaynak gösterilmesini istemektedir.
+
+Önerilen veri seti atfı
+M. L. Han, B. I. Kwak, and H. K. Kim, “TOW-IDS: Automotive Ethernet Intrusion Dataset,” IEEE DataPort, Nov. 1, 2022, doi: 10.21227/bz0w-zc12.
+
+Yayıncı kaynağı: IEEE DataPort, https://doi.org/10.21227/bz0w-zc12
+İlgili makale: M. L. Han, B. I. Kwak, and H. K. Kim, “TOW-IDS: Intrusion Detection System Based on Three Overlapped Wavelets for Automotive Ethernet,” IEEE Transactions on Information Forensics and Security, vol. 18, pp. 411–422, 2023, doi: 10.1109/TIFS.2022.3221893.

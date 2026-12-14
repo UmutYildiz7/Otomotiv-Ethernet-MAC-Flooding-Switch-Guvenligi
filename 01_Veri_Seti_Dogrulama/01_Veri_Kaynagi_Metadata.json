@@ -1,0 +1,19 @@
+{
+  "dataset_name": "TOW-IDS: Automotive Ethernet Intrusion Dataset",
+  "publisher": "IEEE DataPort",
+  "authors": [
+    "Mee Lan Han",
+    "ByungIl Kwak",
+    "Huy Kang Kim"
+  ],
+  "date_created": "2022-11-01",
+  "doi": "10.21227/bz0w-zc12",
+  "license": "Creative Commons Attribution (CC BY)",
+  "source_url": "https://doi.org/10.21227/bz0w-zc12",
+  "version_identifier": "No explicit version number found in downloaded archive or publisher metadata; archive identified by SHA-256.",
+  "analyzed_files": [
+    "Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap",
+    "y_test.csv"
+  ],
+  "scope_note": "This report analyzes the test split only."
+}

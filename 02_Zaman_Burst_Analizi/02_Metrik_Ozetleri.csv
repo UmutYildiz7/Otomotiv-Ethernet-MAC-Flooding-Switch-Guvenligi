@@ -1,0 +1,16 @@
+﻿metrik,deger,tanim
+Toplam test paketi,791611,PCAP kayıt sayısı
+Etiket satırı,791611,Başlıksız CSV veri satırı
+Paket/etiket sayısı eşitliği,EVET,Yapısal eşleşme kontrolü
+Paket ID sıralaması,1..N kesintisiz,CSV packet_id sütunu
+Test kaydı süresi (s),396.6286458969116,Son ve ilk PCAP zaman damgası farkı
+M_F paket sayısı,16809,attack_label == M_F
+Ardışık M_F dizisi (burst) sayısı,14104,Etiket dizisinde kesintisiz M_F blokları
+Ortalama burst uzunluğu (paket),1.1917895632444697,M_F paket sayısı / burst sayısı
+En uzun burst (paket),5,En uzun kesintisiz M_F etiketi dizisi
+Ortalama paket indeks farkı,3.0165397429795338,Ardışık M_F paketlerinin sıra numarası farkı
+Ortalama gerçek zaman aralığı (ms),1.1898561893673751,Ardışık M_F paketlerinin PCAP zaman damgası farkı
+Medyan gerçek zaman aralığı (ms),1.1649131774902344,Ardışık M_F paketlerinin PCAP zaman damgası farkı
+M_F kaynak MAC benzersiz sayısı,3000,M_F etiketli Ethernet çerçevelerinin kaynak MAC alanı
+M_F kaynak MAC entropisi (bit),11.545170158736541,"Shannon entropisi, gözlenen kaynak MAC frekansları"
+M_F paketlerinin bulunduğu pencere,W7,10 eşit süreli zaman penceresi

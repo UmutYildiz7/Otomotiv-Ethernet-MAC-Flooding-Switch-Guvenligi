@@ -1,0 +1,2 @@
+﻿threshold_unique_macs,precision,recall,f1,pr_auc_average_precision,false_alarm_rate,tp,fp,tn,fn
+10,1.0,0.1337579617834395,0.23595505617977527,0.6008469304806104,0.0,21,0,240,136

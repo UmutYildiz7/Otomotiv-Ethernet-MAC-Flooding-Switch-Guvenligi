@@ -1,0 +1,20 @@
+AŞAMA 2 – GÜNCELLENMİŞ ZAMAN/BURST ANALİZİ
+
+Dosyalar:
+01_Metrik_Tanimlari.pdf/.txt : Kullanılan metriklerin açık tanımları.
+02_Guncellenmis_Analiz_Kodu.py : Güncellenmiş, tekrar çalıştırılabilir analiz kodu.
+02_Metrik_Ozetleri.csv : Temel metriklerin sayısal özeti.
+03_Zaman_Penceresi_Dagilimi.csv : 10 eşit süreli pencerenin paket dağılımı.
+04_M_F_Burst_Detaylari.csv : Her kesintisiz M_F etiket bloğunun uzunluğu.
+05_Burst_Uzunluk_Dagilimi.csv : Burst uzunluğu frekansları.
+06_M_F_Gercek_Zaman_Araliklari.csv : Ardışık M_F paketleri arasındaki paket indeks farkı ve gerçek zaman aralığı.
+07_M_F_Kaynak_MAC_Dagilimi.csv : M_F kaynak MAC adreslerinin frekansları.
+08-11_*.png : Zaman penceresi, burst, zaman aralığı ve MAC grafikleri.
+12_Zaman_Burst_Analiz_Raporu.pdf : Sonuç ve grafik raporu.
+13_Ham_Analiz_Ciktisi.txt : Gerçek çalıştırma özeti.
+
+Tekrar çalıştırma:
+python 02_Guncellenmis_Analiz_Kodu.py --pcap <test.pcap> --labels <y_test.csv> --out <cikti_klasoru>
+
+Gereksinimler: Python 3.9+, numpy, pandas, matplotlib.
+Not: Burst, ardışık etiket dizisi olarak tanımlanmıştır; zaman temelli küme ile eş anlamlı değildir.

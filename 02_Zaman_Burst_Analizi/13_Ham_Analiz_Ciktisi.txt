@@ -1,0 +1,35 @@
+TOW-IDS VERİ SETİ DOĞRULAMA VE ZAMAN/BURST ANALİZİ – ÇALIŞTIRMA ÇIKTISI
+Durum: Başarılı
+PCAP: Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap
+CSV: y_test.csv
+PCAP paket sayısı: 791611
+CSV veri satırı: 791611
+Satır/paket sayısı eşitliği: True
+packet_id 1..N kesintisiz: True
+PCAP linktype: 1 (Ethernet)
+PCAP magic: 4d3cb2a1
+İlk zaman damgası: 1599904979.795192003
+Son zaman damgası: 1599905376.423837900
+Toplam süre (s): 396.628645897
+Etiket dağılımı:
+  Normal: 660777 (83.472438%)
+  C_D: 41203 (5.204955%)
+  C_R: 29847 (3.770412%)
+  P_I: 26013 (3.286084%)
+  F_I: 16962 (2.142719%)
+  M_F: 16809 (2.123391%)
+M_F paket: 16809
+Ardışık M_F burst sayısı: 14104
+Ortalama burst uzunluğu: 1.191789563 paket
+En uzun burst: 5 paket
+Ortalama paket indeks farkı: 3.016539743 paket
+Ortalama gerçek zaman aralığı: 1.189856189 ms
+Medyan gerçek zaman aralığı: 1.164913177 ms
+Benzersiz M_F kaynak MAC: 3000
+Kaynak MAC Shannon entropisi: 11.545170159 bit
+M_F eşit süreli pencereler: 7: 16809
+
+YÖNTEM NOTU: CSV başlıksızdır; header=None kullanılmıştır.
+YÖNTEM NOTU: Burst, paket sırasındaki kesintisiz M_F etiket blokları olarak tanımlanmıştır.
+YÖNTEM NOTU: Paket indeks farkı ve gerçek zaman farkı ayrı metriklerdir.
+YÖNTEM NOTU: Satır sayısı/sıra doğrulaması semantik etiket doğruluğunu tek başına kanıtlamaz.

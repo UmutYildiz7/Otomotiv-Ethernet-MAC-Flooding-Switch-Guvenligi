@@ -1,0 +1,31 @@
+METRİK TANIMLARI – TOW-IDS TEST PCAP / y_test.csv
+
+1. Paket sayısı
+PCAP dosyasındaki kayıtlı Ethernet paketlerinin sayısıdır. PCAP kayıt başlıkları tek tek okunarak hesaplanır.
+
+2. Sınıf dağılımı
+Her saldırı etiketi için CSV'deki kayıt sayısıdır. Sınıf oranı = sınıf paket sayısı / toplam etiketli paket sayısı × 100.
+
+3. Ardışık M_F dizisi (etiket tabanlı burst/run)
+Paket sırası içinde bir veya daha fazla M_F etiketinin kesintisiz devam ettiği en uzun bloktur. Araya başka bir etiket girdiğinde yeni blok başlar. Bu metrik etiket dizisi temellidir; fiziksel katmanda gerçek bir saldırı patlaması veya zaman temelli küme anlamına tek başına gelmez.
+
+4. Burst uzunluğu
+Bir ardışık M_F dizisindeki M_F etiketli paket sayısıdır. Ortalama burst uzunluğu = toplam M_F paket sayısı / burst sayısı.
+
+5. Paket indeks farkı
+Ardışık iki M_F paketinin paket sıra numaraları arasındaki farktır. Birimsiz paket sayısı farkıdır; milisaniye değildir.
+
+6. Gerçek zaman aralığı
+Ardışık iki M_F paketinin PCAP zaman damgaları farkıdır. Milisaniye cinsinden Δt_ms = (t[i+1] − t[i]) × 1000.
+
+7. Eşit süreli zaman pencereleri
+PCAP başlangıç ve bitiş zamanları arasındaki toplam süre 10 eşit süreli aralığa bölünür. Her paketin PCAP zaman damgası bu aralıklardan birine atanır. Bu yöntem eşit paket sayılı qcut penceresi değildir.
+
+8. Kaynak MAC çeşitliliği
+M_F etiketli Ethernet çerçevelerinin kaynak MAC alanındaki benzersiz adres sayısıdır.
+
+9. Kaynak MAC Shannon entropisi
+M_F paketleri içindeki kaynak MAC adresi frekansları p_i kullanılarak H = −Σ p_i log2(p_i) hesaplanır. Birimi bittir. Entropi, gözlenen kaynak adresi dağılımının çeşitliliğini özetler; tek başına saldırı kanıtı veya IDS başarım metriği değildir.
+
+10. Yorum sınırı
+Bu aşama veri setinin tanımlayıcı analizidir. Sonuçlar fiziksel switch üzerinde ölçülmüş saldırı başarımı, gerçek zamanlı ağ performansı veya Port Security etkinliği olarak yorumlanmamalıdır.

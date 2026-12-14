@@ -1,0 +1,5 @@
+AŞAMA 4 TESLİM PAKETİ
+
+Word raporu, analiz kodu, CSV tabloları ve grafikler bu klasörde bulunmaktadır.
+
+Not: Etiket-paket sırası varsayımı resmi kaynakla teyit edilmelidir. Eşik yöntemi keşifseldir. Bağımsız oturumlar olmadığı için makine öğrenmesi genellenebilirliği iddia edilmemiştir.

@@ -1,0 +1,28 @@
+ASAMA 5 TESLIM PAKETI
+
+Icerik:
+- Asama5_Analiz_Raporu.docx
+- Asama5_Sonuclar.csv
+- f1_karsilastirma.png
+- recall_karsilastirma.png
+- false_alarm_karsilastirma.png
+- confusion_matrix_karsilastirma.png
+
+Rapor, Asama5_Model_Sonuclari klasorundeki gercek model
+karsilastirma CSV dosyasindan olusturulmustur.
+
+Modeller:
+- Logistic Regression
+- Random Forest
+
+Ozellik gruplari:
+- Paket sayisi
+- Paket + benzersiz kaynak MAC sayisi
+- Paket + MAC sayisi + MAC entropisi
+- Tum ozellikler (zamansal ozellikler dahil)
+
+Not:
+Sonuclar pencere seviyesindedir. Pencere etiketleme
+kuralindan kaynaklanan sinif dengesizligi raporda belirtilmistir.
+Packet Tracer calismasi simülasyon kapsamindadir.
+Fiziksel donanimda dogrulama yapildigi iddia edilmemektedir.
